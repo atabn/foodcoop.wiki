@@ -1,18 +1,14 @@
-# Web Annotations
 
 An annotation is considered to be a set of connected resources, typically including a body and target, and conveys that the body is related to the target. The exact nature of this relationship changes according to the intention of the annotation, but the body is most frequently somehow "about" the target.
 
 ## Example
 
-`{
-  "@id": "http://example.org/anno1",
-
-  "@type": "Annotation",
-
-  "body": {"@id": "http://example.org/post1"},
-
-  "target": "http://example.com/page1" 
-}`
+`{`
+  `"@id": "http://example.org/anno1",`
+  `"@type": "Annotation",`
+  `"body": {"@id": "http://example.org/post1"},`
+  `"target": "http://example.com/page1" `
+`}`
 
 ## Creating Web Annotations
 
