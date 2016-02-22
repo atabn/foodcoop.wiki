@@ -1,1 +1,1 @@
-## Food Cooperative Wiki Page
+## Food Cooperative Project Wiki Page
