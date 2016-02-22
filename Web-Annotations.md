@@ -18,3 +18,5 @@ Annotations provide a more powerful way for an active Reader to comment, correct
 ## Distributed publication of Web Annotations
 
 When a reader creates a Web annotation, they don't have to publish it on the original content site; the reader can publish their annotation content on one or more third-party “annotation services”, or on the reader's local device. This decentralization is one of the key features of Web Annotations, giving the reader (who is now a Content Creator) their choice of publishers, reader communities, and publishing policies. This helps promote healthy competition between services and discourages publisher lock-in. Individuals or special-interest communities can even host their own annotation services.
+
+For further information, see https://www.w3.org/annotation/
