@@ -6,8 +6,11 @@ An annotation is considered to be a set of connected resources, typically includ
 
 `{
   "@id": "http://example.org/anno1",
+
   "@type": "Annotation",
+
   "body": {"@id": "http://example.org/post1"},
+
   "target": "http://example.com/page1" 
 }`
 
