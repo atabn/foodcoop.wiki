@@ -1,1 +1,1 @@
-## SWE 573 wiki page
+## SWE 573 Course Wiki Page
