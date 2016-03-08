@@ -6,9 +6,8 @@ The automation system keeps track all of the data of the cooperative and makes i
 # Types of Users
 
 * **Non-members**: They can browse the products and the producer pages. They can purchase items on-site.
-* **Members**: They can browse the products and the producer pages, comment and rate products, volunteer for any work, see the announcements, see the items they bought so far. Also some foods may be sold on a discount to members.
-* **Salesmen**: In addition to the rights of the members, they have access to the register so they can run shopping sessions. They can define new producers, and add/remove items from stock. They may announce some messages about the newly arrived items to the members. They may also announce volunteer work and later decide which members are selected to conduct that work.
-* **Admin**: In addition to the rights of the salesmen, admins can approve memberships, dismiss any misbehaving members or salesmen from the cooperative. 
+* **Members**: They can browse the products and the producer pages, comment and rate products, volunteer for any work, see the announcements, see the items they bought so far. Also some foods may be sold on a discount to members. Also if they are granted the corresponding permissions from the admins, they can sell items, change inventory levels, define new producers, define new items.
+* **Admin**: Admins can approve memberships, dismiss any misbehaving members from the cooperative. They can also grant some members permission to sell, change inventory levels, define new producers, define new items. 
 * **Visitor**: Any person (member, or non-member) that visits the website of the cooperative.
 
 # Requirements
@@ -23,13 +22,17 @@ The automation system keeps track all of the data of the cooperative and makes i
 * Members shall be able to see the anouncements (messages).
 * Members shall be able to create a profile page where they can display personal information.
 * Members shall be able to see the list of voluntary work pending. They shall be able to apply to any work they choose and later be informed by the system if they were selected.
-* Salesman shall be able to define new producers.
-* Salesman shall be able to define new products.
-* Salesman shall be able to add items to stock.
-* Salesman shall be able to create a shopping session to sell items to a customer. The session contains a list of products, where each product has a weight/quantity so that the total price can be computed. When the session is committed, the system shall deduct the purchased quantities from the stock.
+* Members who are granted special permission by an admin shall be able to define new producers.
+* Members who are granted special permission by an admin shall be able to define new products.
+* Members who are granted special permission by an admin shall be able to add items to stock.
+* Members who are granted special permission by an admin shall be able to create a shopping session to sell items to a customer. The session contains a list of products, where each product has a weight/quantity so that the total price can be computed. When the session is committed, the system shall deduct the purchased quantities from the stock.
 * A member shall be able to see all his past shopping sessions.
-* The system shall give a warning to the salesmen if the stock of an item falls below a specific threshold.
-* Salesman shall be able to announce any volunteer work. The announcement should also contain the deadline for the application to the work. The salesman shall be able to select members if the number of applicants is higher than the number requested.
-* Salesman shall be able to announce any messages about newly arrived products, discounts, etc... 
+* The system shall give a warning to the members if the stock of an item falls below a specific threshold.
+* Members shall be able to announce any volunteer work. The announcement should also contain the deadline for the application to the work. The admins shall be able to select members if the number of applicants is higher than the number requested.
+* Members shall be able to announce any messages about newly arrived products, discounts, etc... 
 * The admins shall be able to approve pending membership requests.
-* The system shall be able to create reports/graphs of sales of various products/product categories/producers over a user defined time range.  
+* The system shall be able to create reports/graphs of sales of various products/product categories/producers over a user defined time range.
+
+
+
+
