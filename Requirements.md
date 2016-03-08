@@ -33,15 +33,4 @@ The automation system keeps track all of the data of the cooperative and makes i
 * The admins shall be able to approve pending membership requests.
 * The system shall be able to create reports/graphs of sales of various products/product categories/producers over a user defined time range.
 
-# Mockups
-
-![](https://github.com/atabn/foodcoop/blob/master/MockLogin.png)
-![](https://github.com/atabn/foodcoop/blob/master/MockTopMenu.png)
-![](https://github.com/atabn/foodcoop/blob/master/MockMember.Ops.png)
-![](https://github.com/atabn/foodcoop/blob/master/Volunteer.png)
-![](https://github.com/atabn/foodcoop/blob/master/MemberRights.png)
-![](https://github.com/atabn/foodcoop/blob/master/Sale1.png)
-![](https://github.com/atabn/foodcoop/blob/master/Sale2.png)
-![](https://github.com/atabn/foodcoop/blob/master/Sale3.png)
-![](https://github.com/atabn/foodcoop/blob/master/Sale4.png)
 
