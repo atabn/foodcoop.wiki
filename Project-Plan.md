@@ -1,1 +1,1 @@
-[https://github.com/atabn/foodcoop/blob/master/Project%20Plan.pdf](Project Plan)
+![Project Plan](https://github.com/atabn/foodcoop/blob/master/Project%20Plan.pdf)
